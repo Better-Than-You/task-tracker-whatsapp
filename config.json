@@ -1,0 +1,14 @@
+{
+  "commands": {
+    "groups": true,
+    "task-action": true,
+    "task": true,
+    "tasks": true,
+    "ping": true,
+    "settings": true,
+    "me": true
+  },
+  "settings": {
+    "processOwnCommands": true
+  }
+}
