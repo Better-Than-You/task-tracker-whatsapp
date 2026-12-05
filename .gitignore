@@ -3,3 +3,5 @@ data/
 auth_info/
 bot.log
 .DS_Store
+
+.env
